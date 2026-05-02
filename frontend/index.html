@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Z Clothing Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">A-Z Clothing</div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search for products...">
+        </div>
+        <div class="cart-icon" id="cartIcon">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar Filters -->
+        <aside class="sidebar">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <h4>Size</h4>
+                <select id="sizeFilter">
+                    <option value="all">All Sizes</option>
+                    <option value="S">Small (S)</option>
+                    <option value="M">Medium (M)</option>
+                    <option value="L">Large (L)</option>
+                    <option value="XL">Extra Large (XL)</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <h4>Max Price</h4>
+                <input type="range" id="priceFilter" min="0" max="200" value="200">
+                <span id="priceValue">$200</span>
+            </div>
+        </aside>
+
+        <!-- Product Gallery -->
+        <main class="gallery">
+            <div id="productGrid" class="product-grid">
+                <!-- Products will be injected here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <div class="chat-widget">
+        <div class="chat-header" id="chatHeader">
+            <span>AI Support</span>
+            <span id="chatToggleBtn">💬</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="msg ai-msg">Hi! How can I help you today?</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Ask a question...">
+                <button id="sendChatBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="toastContainer" class="toast-container"></div>
+    <script src="toast.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
